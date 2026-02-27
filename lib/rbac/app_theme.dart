@@ -18,7 +18,7 @@ class AppTheme {
       
       // Global CardTheme enforces consistent elevation, margins, and rounded corners
       // so we don't need to specify these in every individual card.
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 2,
         margin: const EdgeInsets.symmetric(
           vertical: AppSpacing.sm,

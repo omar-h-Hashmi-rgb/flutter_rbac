@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'user_role.dart';
 import 'ui_component_type.dart';
 import 'role_provider.dart';
+import 'component_access_provider.dart';
 import 'ui_components.dart';
 import 'app_spacing.dart';
 import 'auth_service.dart';
